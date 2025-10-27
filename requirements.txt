@@ -1,0 +1,6 @@
+dotenv
+python-dotenv
+prompt_toolkit
+anthropic
+mcp
+pydantic
